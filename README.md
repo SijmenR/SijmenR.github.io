@@ -6,8 +6,8 @@ the published site is still public at the domain above.
 
 ## Structure
 
-- `index.html` — the whole site on one page: photo beside a left-aligned column with name, tagline, blurb and contact details, a `#cv` section linking to `cv.pdf`, and a `#research` section with paper titles and abstracts. The nav items jump to `#top`, `#cv` and `#research`
-- `cv.pdf` — linked from the CV section of `index.html`, opening in a new tab
+- `index.html` — the whole site on one page: photo beside a left-aligned column with name, tagline, blurb and contact details, a `#cv` section linking to `cv.pdf`, and a `#research` section with paper titles and abstracts. The nav items jump to `#top` and `#research`; the CV nav item opens `cv.pdf` directly in a new tab
+- `cv.pdf` — linked from the CV nav item and the CV section of `index.html`, opening in a new tab
 - `sticky-deposits-paper.pdf` — the job market paper, linked directly from its title
   page (`00 main.tex`) as the "latest version" URL; **not** linked from any nav or page on the site
 - `research.html` — redirect to `/#research`, kept so old links keep working
